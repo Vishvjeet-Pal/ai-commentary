@@ -1,0 +1,15 @@
+path: data
+
+train: images/train
+val: images/val
+
+nc: 7
+
+names:
+  0: ball
+  1: bat
+  2: batsman
+  3: bowler
+  4: fielder
+  5: stumps
+  6: boundary
